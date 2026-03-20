@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>logInBox</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+<body>
+    
+    <div class="wrap">
+
+
+
+        <div class="logInBox">
+            <input type="text" id="email" placeholder="write your email">
+            <p class="error hideError" id="error ">не вірна пошта</p>
+            <input type="text"  id="password" placeholder="write your password">
+            <button id="agree">Agree</button>
+            <div class="tips hideTips">
+                <p id="tips1">пароль має містити літири малого регістру</p>
+                <p id="tips2">довжина паролю більше 6-ти знаків і менше 20-ти</p>
+                <p id="tips3">пароль має містити літири більшого регістру</p>
+                <p id="tips4">пароль має містити цифри</p>
+                <p id="tips5">пароль має містити пеціальні символи</p>
+            </div>
+        </div>
+
+        <h1 id="WELCOME">WELCOME</h1>
+
+
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
